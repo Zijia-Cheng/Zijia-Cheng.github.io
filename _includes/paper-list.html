@@ -1,0 +1,18 @@
+<div class="paper-list">
+  {% for paper in site.data.research_papers %}
+    {% if include.featured and paper.featured != true %}{% continue %}{% endif %}
+    {% if include.group and paper.group != include.group %}{% continue %}{% endif %}
+    {% assign paper_url = paper.url %}
+    {% unless paper_url contains '://' %}{% assign paper_url = paper_url | relative_url %}{% endunless %}
+    <article class="paper-card">
+      <div class="paper-card__body">
+        <p class="paper-card__meta"><span>{{ paper.venue | escape }}</span> <span>{{ paper.year }}</span></p>
+        <h3><a href="{{ paper_url }}">{{ paper.title | escape }}</a></h3>
+        {% if paper.role %}<p class="paper-card__role">{{ paper.role | escape }}</p>{% endif %}
+        <p>{{ paper.summary | escape }}</p>
+        {% if paper.doi_url and paper.doi_url != paper.url %}<a class="paper-card__source" href="{{ paper.doi_url }}">Journal article</a>{% endif %}
+      </div>
+      {% include paper-figure.html paper=paper %}
+    </article>
+  {% endfor %}
+</div>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+  <rect width="960" height="440" rx="26" fill="#eef0fa"/>
+  <g fill="none" stroke-width="3" stroke-linejoin="round">
+    <path d="M480 75 605 147 605 292 480 365 355 292 355 147Z" fill="#d9def7" stroke="#6154ac"/>
+    <path d="M480 75V365M355 147 605 292M355 292 605 147" stroke="#9991cc" stroke-dasharray="6 6"/>
+    <path d="M155 220H805M480 36V404" stroke="#a9adc4" stroke-width="2"/>
+  </g>
+  <g fill="#4b3d91"><circle cx="480" cy="220" r="8"/><circle cx="605" cy="147" r="8"/><circle cx="605" cy="220" r="8"/></g>
+  <g fill="#30265f" font-family="system-ui,sans-serif" font-size="25"><text x="494" y="251">Γ</text><text x="625" y="150">K</text><text x="625" y="228">M</text></g>
+</svg>

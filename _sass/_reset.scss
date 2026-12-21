@@ -7,15 +7,9 @@
 html {
   /* apply a natural box layout model to all elements */
   box-sizing: border-box;
-  // background-color: $background-color;
+  background-color: #f1f2f7;
   font-size: 16px;
-  
-  /* Background image setup */
-  background-image: url('/images/background.png'); /* Update with your image path */
-  background-size: cover; /* Cover the entire page */
-  background-position: center; /* Center the background image */
-  background-repeat: no-repeat; /* Do not repeat the background */
-  
+
   @include breakpoint($medium) {
     font-size: 18px;
   }

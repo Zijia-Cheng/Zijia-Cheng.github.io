@@ -53,6 +53,11 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% if page.cover %}
+        <figure class="note-cover">
+          <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}" decoding="async">
+        </figure>
+        {% endif %}
         {{ content }}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>

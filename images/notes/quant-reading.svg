@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+  <rect width="960" height="440" rx="26" fill="#eef0fa"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M142 298h238m-215-5V128m15 138 49-31 37 4 48-52 43-23" stroke="#6755ae"/>
+    <path d="M584 153 544 197l40 44m132-88 40 44-40 44m-47-97-38 106" stroke="#62529e"/>
+    <path d="M478 109v192" stroke="#c6c8e4" stroke-width="2"/>
+  </g>
+  <g fill="#38315e" text-anchor="middle" font-family="system-ui,sans-serif" font-size="27">
+    <text x="260" y="352">Statistical learning</text>
+    <text x="653" y="352">Scientific software</text>
+  </g>
+</svg>

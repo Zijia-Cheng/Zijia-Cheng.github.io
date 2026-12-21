@@ -41,6 +41,12 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% assign current_paper = site.data.research_papers | where: "url", page.url | first %}
+        {% if current_paper.figure %}
+        <div class="paper-detail-figure">
+          {% include paper-figure.html paper=current_paper %}
+        </div>
+        {% endif %}
         {{ content }}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
