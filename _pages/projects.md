@@ -3,35 +3,35 @@ layout: archive
 title: "Projects"
 permalink: /projects/
 author_profile: true
+personal_page: true
 ---
 
-This page collects a few representative projects that sit a little outside the formal publication list.
-Some are small software tools; others are ways of organizing research or explaining technical work more clearly.
+## DrawBZ
 
-## Selected Projects
+When I was comparing spectra from different crystals, I kept redrawing their Brillouin zones by hand. I wrote **DrawBZ**, a small Python tool that builds the bulk and surface Brillouin zones from a crystal structure.
 
-### DrawBZ
+[View the code](https://github.com/Zijia-Cheng/DrawBZ) · [Read the project note]({{ '/posts/2022/07/blog-post-1/' | relative_url }})
 
-DrawBZ is a lightweight Python tool for constructing bulk and surface Brillouin zones for complicated crystal structures.
-I wrote it because this was a recurring pain point in day-to-day research: the geometry matters, but redrawing everything by hand is slow,
-error-prone, and not a good use of time.
+## From data to figures
 
-- Related post: <a href="/posts/2022/07/blog-post-1/">Drawing BZ without Any Pain</a>
-- Code: <a href="https://github.com/Zijia-Cheng/DrawBZ">GitHub repository</a>
+In spectroscopy, the hard part is often deciding what two measurements can tell you when you put them side by side. My [research notes]({{ '/research/' | relative_url }}) show how that plays out in materials ranging from elemental arsenic to kagome magnets.
 
-### Research summaries and project pages
+I’m interested in a related problem in quantitative modeling: how to construct a feature, test whether it holds up, and distinguish a reproducible signal from a coincidence.
 
-One goal of this site is to make research easier to browse than it would be from a publication list alone.
-I want each project page to explain, in plain language, what the material system is, what the measurement challenge was,
-and what changed in our understanding after the work was done.
+## Notes
 
-### Quantitative research interests
-
-Beyond condensed matter physics, I am also interested in statistical modeling, machine learning, and quantitative research.
-What draws me there is not just prediction, but the craft of building robust workflows: feature construction, careful validation,
-signal decomposition, and deciding what deserves to be trusted.
-
-### Scientific workflow and data interpretation
-
-A lot of research progress comes from infrastructure that never appears in a title line. I care about small tools, clean data handling,
-and reproducible analysis pipelines that make it easier to compare samples, revisit old measurements, and communicate results clearly.
+<div class="paper-list">
+  {% for post in site.posts %}
+  <article class="paper-card">
+    <div class="paper-card__body">
+      <p class="paper-card__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time></p>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    </div>
+    {% if post.cover %}
+    <figure class="paper-figure">
+      <a href="{{ post.url | relative_url }}"><img src="{{ post.cover | relative_url }}" alt="{{ post.cover_alt | escape }}" loading="lazy" decoding="async"></a>
+    </figure>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>

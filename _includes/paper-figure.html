@@ -1,0 +1,13 @@
+{% if include.paper.figure %}
+<figure class="paper-figure">
+  <a href="{% if include.paper.figure_source %}{{ include.paper.figure_source }}{% else %}{{ include.paper.figure | relative_url }}{% endif %}">
+    <img src="{% if include.paper.figure contains '://' %}{{ include.paper.figure }}{% else %}{{ include.paper.figure | relative_url }}{% endif %}" alt="{{ include.paper.alt | escape }}" loading="lazy" decoding="async">
+  </a>
+  {% if include.paper.figure_credit or include.paper.figure_license_url %}
+  <figcaption>
+    {% if include.paper.figure_credit %}{{ include.paper.figure_credit | escape }}{% endif %}
+    {% if include.paper.figure_license_url %}<a href="{{ include.paper.figure_license_url }}">License</a>{% endif %}
+  </figcaption>
+  {% endif %}
+</figure>
+{% endif %}
